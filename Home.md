@@ -7,4 +7,5 @@ As you can see in the [provided example launch file](https://github.com/uf-mil/r
  - `/handler_module`: As specified on the [[alarm handlers]] page, this is used to specify where the alarm handler classed can be found. It is important to have this file in your python path (which can be done with an `__init__.py` in the folder and a `setup.py` in the catkin package)
 - `/meta_alarms/*`: As specified on the [[meta alarms]] page, this is used to setup meta alarms and their sensitivity lists. This param should be a dictionary that maps meta alarm names -> sub alarm names. If any of the sub alarms are raised or cleared, that meta alarm's `meta_predicate` will be called if it can.
 - `/known_alarms`: (optional) a listing of alarms you plan to use. This is helpful since alarm broadcasters and listeners will alert you if you try to broadcast to or listen to an alarm that doesn't exist.
+
 See the example launch if you have any questions.
